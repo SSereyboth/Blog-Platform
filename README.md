@@ -1,4 +1,148 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+
+# Laravel 12 Blog Platform
+
+## 1. Project Description
+
+This is a blog platform developed using Laravel 12 and MySQL.
+
+Users can register, log in, create blog posts, upload cover images, manage comments, and search for posts.
+
+The system has three user roles: Reader, Author, and Admin.
+
+## 2. Technologies Used
+
+- PHP 8.5
+- Laravel 12
+- MySQL
+- HTML
+- CSS
+- Bootstrap 5
+- JavaScript
+- AJAX (Fetch API)
+- Git and GitHub
+
+## 3. Main Features
+
+### Authentication
+- User registration
+- User login and logout
+- Password hashing
+- Role-based access control
+
+### Posts
+- Create posts
+- View posts
+- Edit posts
+- Delete posts
+- Upload cover images
+- Draft and published status
+
+### Categories and Tags
+- Create categories
+- Edit categories
+- Delete categories
+- Assign tags to posts
+
+### Comments
+- Submit comments
+- Admin approval
+- Delete comments
+
+### AJAX Search
+- Search posts without refreshing the page
+- Display search results dynamically
+
+### Dashboard
+- Role-based dashboard
+- Navigation menu
+- Responsive Bootstrap interface
+
+## 4. User Roles
+
+| Role | Permissions |
+|---|---|
+| Reader | View posts and submit comments |
+| Author | Manage their own posts |
+| Admin | Manage posts, categories, tags, and comments |
+
+## 5. Installation Guide
+
+### Step 1: Clone the repository
+
+```bash
+git clone https://github.com/SSereyboth/Blog-Platform.git
+```
+
+### Step 2: Enter the project folder
+
+```bash
+cd blog-platform
+```
+
+### Step 3: Install PHP dependencies
+
+```bash
+composer install
+```
+
+### Step 4: Create environment file
+
+```bash
+cp .env.example .env
+```
+
+On Windows PowerShell, you can also use:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+### Step 5: Generate application key
+
+```bash
+php artisan key:generate
+```
+
+### Step 6: Configure MySQL
+
+Create a database named:
+
+`blog_platform`
+
+Update your `.env` file with your own MySQL credentials.
+
+### Step 7: Run migrations
+
+```bash
+php artisan migrate
+```
+
+### Step 8: Create storage link
+
+```bash
+php artisan storage:link
+```
+
+### Step 9: Start Laravel
+
+```bash
+php artisan serve
+```
+
+Open:
+
+http://127.0.0.1:8000
+
+## 6. Developer
+
+Student Final Project
+
+## 7. License
+
+This project was developed for educational purposes.
+
+
+<!-- <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
 <a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
@@ -56,4 +200,4 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 
 ## License
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT). -->
